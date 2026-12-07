@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>liliths void</title>
+  <style>
+    body {
+      background-color: #000000;
+      color: #000000;
+      font-family: "Courier New", Courier, monospace;
+      width: 100%;
+      height: 15000000px;
+      margin: 0;
+      padding: 0;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    ::selection {
+      background: #330000;
+      color: #ff2a2a;
+    }
+
+    .fragment {
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 80%;
+      max-width: 600px;
+      text-align: center;
+      font-size: 16px;
+      user-select: text;
+    }
+  </style>
+</head>
+<body>
+  <div class="fragment" style="top: 47200px;">
+     read my name for it means death.
+  </div>
+
+  <div class="fragment" style="top: 129600px;">
+        AZRAEL
+  </div>
+</body>
+</html>
